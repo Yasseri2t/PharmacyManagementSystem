@@ -200,7 +200,7 @@ body { background: var(--sd-bg); }
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   gap: 8px;
-  max-height: 180px;
+  max-height: 160px;
   overflow-y: auto;
   margin-bottom: 14px;
   padding-right: 4px;

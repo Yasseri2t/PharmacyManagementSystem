@@ -145,5 +145,5 @@ $grand = mysqli_fetch_assoc(mysqli_query($conn,
         </form>
     </div>
 </div>
-
+<a href="archives.php" class="btn btn-cyan">🗄️ View Archives</a>
 </div></body></html>
